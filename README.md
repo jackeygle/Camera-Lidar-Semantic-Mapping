@@ -11,9 +11,10 @@ segmentation networks on other sites, seasons and platforms.
 
 ## Demo
 
-<!-- To add the video: edit this file on GitHub and drag the MP4 here (max 10 MB on a free plan). -->
+[![Semantic voxel map in RViz](docs/demo.gif)](docs/demo.mp4)
 
-*Demo video coming soon.*
+*Semantic voxel map built from RELLIS-3D, shown in RViz with the camera image and label panels. Click for the full
+video ([docs/demo.mp4](docs/demo.mp4)).*
 
 ## Contents
 
