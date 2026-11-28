@@ -1,0 +1,4 @@
+# S_b2_wx labels, held-out frames
+00001 0 99999 segformer_b2 runs/S_b2_wx/final.pt s_b2_wx
+00000 1706 2846 segformer_b2 runs/S_b2_wx/final.pt s_b2_wx
+00002 2158 4146 segformer_b2 runs/S_b2_wx/final.pt s_b2_wx

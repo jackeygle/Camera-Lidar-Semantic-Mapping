@@ -1,0 +1,4 @@
+# water with S_b2_wf labels, held-out frames
+00001 w_b2wf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --labels pylon_camera_node_label_s_b2_wf --water-dark 0.002
+00000 w_b2wf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --labels pylon_camera_node_label_s_b2_wf --water-dark 0.002 --first 1706 --last 2846
+00002 w_b2wf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --labels pylon_camera_node_label_s_b2_wf --water-dark 0.002 --first 2158 --last 4146

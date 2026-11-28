@@ -1,0 +1,19 @@
+# step 3: 9-class models in the 3D map, held-out frames: camera only, and + lidar labels (separate counts)
+00001 st_s_b1_kd_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_s_b1_kd
+00001 st_s_b1_kd_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_s_b1_kd
+00000 ho1706_st_s_b1_kd_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_s_b1_kd --first 1706 --last 2846
+00000 ho1706_st_s_b1_kd_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_s_b1_kd --first 1706 --last 2846
+00002 ho2158_st_s_b1_kd_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_s_b1_kd --first 2158 --last 4146
+00002 ho2158_st_s_b1_kd_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_s_b1_kd --first 2158 --last 4146
+00001 st_s_b2_gt_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_s_b2_gt
+00001 st_s_b2_gt_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_s_b2_gt
+00000 ho1706_st_s_b2_gt_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_s_b2_gt --first 1706 --last 2846
+00000 ho1706_st_s_b2_gt_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_s_b2_gt --first 1706 --last 2846
+00002 ho2158_st_s_b2_gt_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_s_b2_gt --first 2158 --last 4146
+00002 ho2158_st_s_b2_gt_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_s_b2_gt --first 2158 --last 4146
+00001 st_t_dino_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_t_dino
+00001 st_t_dino_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_t_dino
+00000 ho1706_st_t_dino_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_t_dino --first 1706 --last 2846
+00000 ho1706_st_t_dino_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_t_dino --first 1706 --last 2846
+00002 ho2158_st_t_dino_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_t_dino --first 2158 --last 4146
+00002 ho2158_st_t_dino_sep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --labels pylon_camera_node_label_t_dino --first 2158 --last 4146

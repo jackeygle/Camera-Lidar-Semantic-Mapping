@@ -1,0 +1,13 @@
+# fusion items 1+2 in the map: water return statistics (dark < 0.002 at 4-12 m), camera only vs camera + lidar labels (separate, camera priority); full maps kept for the costmap
+00000 w_cam --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --water-dark 0.002
+00000 w_camlidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002
+00000 w_camlidjoint --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-weight 0.25 --weighted-votes 1 --water-dark 0.002
+00001 w_cam --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --water-dark 0.002
+00001 w_camlidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002
+00001 w_camlidjoint --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-weight 0.25 --weighted-votes 1 --water-dark 0.002
+00003 w_cam --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --water-dark 0.002
+00003 w_camlidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002
+00003 w_camlidjoint --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-weight 0.25 --weighted-votes 1 --water-dark 0.002
+00004 w_cam --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --water-dark 0.002
+00004 w_camlidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002
+00004 w_camlidjoint --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-weight 0.25 --weighted-votes 1 --water-dark 0.002

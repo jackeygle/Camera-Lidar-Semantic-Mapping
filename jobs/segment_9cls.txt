@@ -1,0 +1,10 @@
+# held-out frames labelled by 9-class models: <seq> <first> <last> <kind> <ckpt> <tag>
+00001 0 99999 segformer_b1 runs/S_b1_kd/final.pt s_b1_kd
+00000 1706 2846 segformer_b1 runs/S_b1_kd/final.pt s_b1_kd
+00002 2158 4146 segformer_b1 runs/S_b1_kd/final.pt s_b1_kd
+00001 0 99999 segformer_b2 runs/S_b2_gt/final.pt s_b2_gt
+00000 1706 2846 segformer_b2 runs/S_b2_gt/final.pt s_b2_gt
+00002 2158 4146 segformer_b2 runs/S_b2_gt/final.pt s_b2_gt
+00001 0 99999 dinov2 runs/T3_dino_RR/final.pt t_dino
+00000 1706 2846 dinov2 runs/T3_dino_RR/final.pt t_dino
+00002 2158 4146 dinov2 runs/T3_dino_RR/final.pt t_dino

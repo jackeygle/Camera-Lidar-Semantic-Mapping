@@ -1,0 +1,65 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 10
+      Plane Cell Count: 60
+      Reference Frame: map_centre
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Traversability
+      Enabled: false
+      Topic:
+        Value: /traversability_cells
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Channel Name: rgb
+      Style: Flat Squares
+      Size (m): 0.2
+      Decay Time: 0
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Semantic voxels
+      Enabled: true
+      Topic:
+        Value: /semantic_voxels
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Channel Name: rgb
+      Style: Points
+      Size (Pixels): 3
+      Decay Time: 0
+    - Class: rviz_default_plugins/Path
+      Name: Trajectory
+      Enabled: true
+      Topic:
+        Value: /trajectory
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Color: 255; 255; 255
+      Line Style: Billboards
+      Line Width: 0.3
+  Global Options:
+    Fixed Frame: map
+    Background Color: 30; 30; 35
+    Frame Rate: 15
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Interact
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 160
+      Pitch: 0.9
+      Yaw: 0.8
+      Target Frame: map_centre
+Window Geometry:
+  Width: 1400
+  Height: 900

@@ -1,0 +1,8 @@
+# fusion item 2: separate camera / lidar-label counts, camera priority (compare with optim_a2.txt: joint w0.25+wv, outside_fov); held-out frames
+00001 o_zb32_lidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate
+00001 o_zb32_lidsep_mc2 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --min-camera 2
+00001 o_hr_zb32_lidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --labels pylon_camera_node_label_hrnet --lidar-store separate
+00000 ho1706_o_zb32_lidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --first 1706 --last 2846
+00000 ho1706_o_hr_zb32_lidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --labels pylon_camera_node_label_hrnet --lidar-store separate --first 1706 --last 2846
+00002 ho2158_o_zb32_lidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --first 2158 --last 4146
+00002 ho2158_o_hr_zb32_lidsep --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --labels pylon_camera_node_label_hrnet --lidar-store separate --first 2158 --last 4146

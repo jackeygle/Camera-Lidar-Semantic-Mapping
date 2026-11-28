@@ -1,0 +1,1 @@
+00003 full_sky1 --target points --occlusion none --sky-free 1

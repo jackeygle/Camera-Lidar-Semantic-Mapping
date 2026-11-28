@@ -1,0 +1,70 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: false
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Semantic voxels
+      Enabled: true
+      Topic:
+        Value: /semantic_voxels
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Channel Name: rgb
+      Style: Boxes
+      Size (m): 0.2
+      Decay Time: 0
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Traversability
+      Enabled: false
+      Topic:
+        Value: /traversability_cells
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Channel Name: rgb
+      Style: Flat Squares
+      Size (m): 0.2
+      Decay Time: 0
+    - Class: rviz_default_plugins/Camera
+      Name: Map on camera
+      Enabled: true
+      Topic:
+        Value: /viz/camera
+        Reliability Policy: Reliable
+      Image Rendering: background and overlay
+      Overlay Alpha: 0.5
+      Zoom Factor: 1
+    - Class: rviz_default_plugins/Image
+      Name: Camera labels
+      Enabled: true
+      Topic:
+        Value: /viz/labels
+        Reliability Policy: Reliable
+  Global Options:
+    Fixed Frame: map
+    Background Color: 150; 190; 225
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/ThirdPersonFollower
+      Target Frame: os1_cloud_node
+      Distance: 6
+      Pitch: 0.06
+      Yaw: 0
+      Focal Point:
+        X: -6
+        Y: 0
+        Z: -0.2
+      Near Clip Distance: 0.05
+Window Geometry:
+  Width: 1600
+  Height: 1000

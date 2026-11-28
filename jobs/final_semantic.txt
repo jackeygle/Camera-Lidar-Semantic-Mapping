@@ -1,0 +1,37 @@
+# final semantic comparison on the test sequences (params tuned on 00001): <seq> <run_name> <options>
+00000 pt_last --target points --occlusion none --fusion last
+00000 pt_none --target points --occlusion none
+00000 pt_zb_c16 --target points --occlusion zbuffer --zb-cell 16 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00000 pt_zb_c32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00000 pt_rc_r0.1 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.1
+00000 pt_rc_r0.0 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.0
+00000 px_none --target pixels --occlusion none
+00000 px_rc --target pixels --occlusion raycast
+00000 px_rcd --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00002 pt_last --target points --occlusion none --fusion last
+00002 pt_none --target points --occlusion none
+00002 pt_zb_c16 --target points --occlusion zbuffer --zb-cell 16 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00002 pt_zb_c32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00002 pt_rc_r0.1 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.1
+00002 pt_rc_r0.0 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.0
+00002 px_none --target pixels --occlusion none
+00002 px_rc --target pixels --occlusion raycast
+00002 px_rcd --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00003 pt_last --target points --occlusion none --fusion last
+00003 pt_none --target points --occlusion none
+00003 pt_zb_c16 --target points --occlusion zbuffer --zb-cell 16 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00003 pt_zb_c32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00003 pt_rc_r0.1 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.1
+00003 pt_rc_r0.0 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.0
+00003 px_none --target pixels --occlusion none
+00003 px_rc --target pixels --occlusion raycast
+00003 px_rcd --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00004 pt_last --target points --occlusion none --fusion last
+00004 pt_none --target points --occlusion none
+00004 pt_zb_c16 --target points --occlusion zbuffer --zb-cell 16 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00004 pt_zb_c32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00004 pt_rc_r0.1 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.1
+00004 pt_rc_r0.0 --target points --occlusion raycast --rc-margin 0.6 --rc-margin-rel 0.0
+00004 px_none --target pixels --occlusion none
+00004 px_rc --target pixels --occlusion raycast
+00004 px_rcd --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1

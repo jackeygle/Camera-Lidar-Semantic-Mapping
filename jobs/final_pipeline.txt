@@ -1,0 +1,7 @@
+# final pipeline (map + geometry) on the test sequences; sky_free 1 is the default, 0/2 ablation on 00000
+00000 full_sky1 --target points --occlusion none --sky-free 1
+00002 full_sky1 --target points --occlusion none --sky-free 1
+00003 full_sky1 --target points --occlusion none --sky-free 1
+00004 full_sky1 --target points --occlusion none --sky-free 1
+00000 full_sky0 --target points --occlusion none --sky-free 0
+00000 full_sky2 --target points --occlusion none --sky-free 2

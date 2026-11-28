@@ -1,0 +1,34 @@
+# held-out evaluation for network labels: frames neither network trained on (00001 all; 00000 1706-2846 val; 00002 2158-4146 test)
+00001 ho_human_none --target points --occlusion none
+00001 ho_human_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00001 ho_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext
+00001 ho_human_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext
+00001 ho_human_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside
+00001 ho_human_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1
+00001 ho_hrsub_none --target points --occlusion none --labels pylon_camera_node_label_hrnet_sub
+00001 ho_hr_none --target points --occlusion none --labels pylon_camera_node_label_hrnet
+00001 ho_hr_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet
+00001 ho_hr_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --lidar-labels os1_cloud_node_salsanext --lidar-conf 1
+00001 ho_hr_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00000 ho1706_human_none --target points --occlusion none --first 1706 --last 2846
+00000 ho1706_human_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --first 1706 --last 2846
+00000 ho1706_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext --first 1706 --last 2846
+00000 ho1706_human_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --first 1706 --last 2846
+00000 ho1706_human_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside --first 1706 --last 2846
+00000 ho1706_human_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --first 1706 --last 2846
+00000 ho1706_hrsub_none --target points --occlusion none --labels pylon_camera_node_label_hrnet_sub --first 1706 --last 2846
+00000 ho1706_hr_none --target points --occlusion none --labels pylon_camera_node_label_hrnet --first 1706 --last 2846
+00000 ho1706_hr_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --first 1706 --last 2846
+00000 ho1706_hr_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --first 1706 --last 2846
+00000 ho1706_hr_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1 --first 1706 --last 2846
+00002 ho2158_human_none --target points --occlusion none --first 2158 --last 4146
+00002 ho2158_human_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --first 2158 --last 4146
+00002 ho2158_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext --first 2158 --last 4146
+00002 ho2158_human_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --first 2158 --last 4146
+00002 ho2158_human_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside --first 2158 --last 4146
+00002 ho2158_human_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --first 2158 --last 4146
+00002 ho2158_hrsub_none --target points --occlusion none --labels pylon_camera_node_label_hrnet_sub --first 2158 --last 4146
+00002 ho2158_hr_none --target points --occlusion none --labels pylon_camera_node_label_hrnet --first 2158 --last 4146
+00002 ho2158_hr_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --first 2158 --last 4146
+00002 ho2158_hr_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --first 2158 --last 4146
+00002 ho2158_hr_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --labels pylon_camera_node_label_hrnet --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1 --first 2158 --last 4146

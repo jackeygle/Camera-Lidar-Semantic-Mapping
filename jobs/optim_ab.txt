@@ -1,0 +1,56 @@
+# optimisation A (lidar labels) + B (observation weights); anchor o_zb32; select on 00001, report 00000/00002/00003/00004
+00001 o_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00001 o_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext
+00001 o_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext
+00001 o_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside
+00001 o_zb32_lidw0.5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-weight 0.5
+00001 o_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1
+00001 o_zb32_edge5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3
+00001 o_zb32_range20 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --range-decay 20
+00001 o_zb32_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --weighted-votes 1
+00001 o_zb32_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00001 o_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00000 o_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00000 o_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext
+00000 o_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext
+00000 o_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside
+00000 o_zb32_lidw0.5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-weight 0.5
+00000 o_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1
+00000 o_zb32_edge5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3
+00000 o_zb32_range20 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --range-decay 20
+00000 o_zb32_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --weighted-votes 1
+00000 o_zb32_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00000 o_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00002 o_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00002 o_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext
+00002 o_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext
+00002 o_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside
+00002 o_zb32_lidw0.5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-weight 0.5
+00002 o_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1
+00002 o_zb32_edge5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3
+00002 o_zb32_range20 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --range-decay 20
+00002 o_zb32_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --weighted-votes 1
+00002 o_zb32_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00002 o_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00003 o_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00003 o_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext
+00003 o_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext
+00003 o_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside
+00003 o_zb32_lidw0.5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-weight 0.5
+00003 o_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1
+00003 o_zb32_edge5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3
+00003 o_zb32_range20 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --range-decay 20
+00003 o_zb32_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --weighted-votes 1
+00003 o_zb32_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00003 o_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00004 o_zb32 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00004 o_lidonly --target points --occlusion none --camera 0 --lidar-labels os1_cloud_node_salsanext
+00004 o_zb32_lid --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext
+00004 o_zb32_lidout --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-mode outside
+00004 o_zb32_lidw0.5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-weight 0.5
+00004 o_zb32_lidconf --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1
+00004 o_zb32_edge5 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3
+00004 o_zb32_range20 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --range-decay 20
+00004 o_zb32_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --weighted-votes 1
+00004 o_zb32_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1
+00004 o_zb32_lidconf_edge5_wv --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --edge-px 5 --edge-weight 0.3 --weighted-votes 1

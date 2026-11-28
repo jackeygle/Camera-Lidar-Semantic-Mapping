@@ -1,0 +1,7 @@
+# tuning round 2 on 00001, anchored at pt_zb_c16_a0.5_r0.1 (best fine mIoU of round 1); one parameter varied per run
+00001 pt_zb_c24_a0.5_r0.1 --target points --occlusion zbuffer --zb-cell 24 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00001 pt_zb_c32_a0.5_r0.1 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00001 pt_zb_c16_a0.3_r0.1 --target points --occlusion zbuffer --zb-cell 16 --zb-tol-abs 0.3 --zb-tol-rel 0.1
+00001 pt_zb_c16_a1.0_r0.1 --target points --occlusion zbuffer --zb-cell 16 --zb-tol-abs 1.0 --zb-tol-rel 0.1
+00001 pt_zb_c16_a0.5_r0.2 --target points --occlusion zbuffer --zb-cell 16 --zb-tol-abs 0.5 --zb-tol-rel 0.2
+00001 px_rcd_c16_a0.5_r0.1 --target pixels --occlusion raycast-depth --zb-cell 16 --zb-tol-abs 0.5 --zb-tol-rel 0.1

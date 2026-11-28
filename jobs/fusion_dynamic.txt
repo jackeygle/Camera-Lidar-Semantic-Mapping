@@ -1,0 +1,6 @@
+# fusion item 4: clear stale moving-object voxels in the map (dynamic_hold scans); check-dynamic = are people present now kept
+00000 d_hold0 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002 --check-dynamic 1
+00000 d_hold10 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002 --check-dynamic 1 --dynamic-hold 10
+00001 d_hold0 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002 --check-dynamic 1
+00001 d_hold10 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002 --check-dynamic 1 --dynamic-hold 10
+00001 d_hold30 --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1 --sky-free 1 --lidar-labels os1_cloud_node_salsanext --lidar-conf 1 --lidar-store separate --water-dark 0.002 --check-dynamic 1 --dynamic-hold 30

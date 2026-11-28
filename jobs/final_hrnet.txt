@@ -1,0 +1,25 @@
+# step 8: HRNet labels. hrsub = network labels on the human-labelled frames only; hr = network labels on every frame
+00000 hrsub_pt_none --labels pylon_camera_node_label_hrnet_sub --target points --occlusion none
+00000 hrsub_pt_zb_c32 --labels pylon_camera_node_label_hrnet_sub --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00000 hr_pt_none --labels pylon_camera_node_label_hrnet --target points --occlusion none
+00000 hr_pt_zb_c32 --labels pylon_camera_node_label_hrnet --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00000 hr_px_none --labels pylon_camera_node_label_hrnet --target pixels --occlusion none
+00000 hr_px_rcd --labels pylon_camera_node_label_hrnet --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00002 hrsub_pt_none --labels pylon_camera_node_label_hrnet_sub --target points --occlusion none
+00002 hrsub_pt_zb_c32 --labels pylon_camera_node_label_hrnet_sub --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00002 hr_pt_none --labels pylon_camera_node_label_hrnet --target points --occlusion none
+00002 hr_pt_zb_c32 --labels pylon_camera_node_label_hrnet --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00002 hr_px_none --labels pylon_camera_node_label_hrnet --target pixels --occlusion none
+00002 hr_px_rcd --labels pylon_camera_node_label_hrnet --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00003 hrsub_pt_none --labels pylon_camera_node_label_hrnet_sub --target points --occlusion none
+00003 hrsub_pt_zb_c32 --labels pylon_camera_node_label_hrnet_sub --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00003 hr_pt_none --labels pylon_camera_node_label_hrnet --target points --occlusion none
+00003 hr_pt_zb_c32 --labels pylon_camera_node_label_hrnet --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00003 hr_px_none --labels pylon_camera_node_label_hrnet --target pixels --occlusion none
+00003 hr_px_rcd --labels pylon_camera_node_label_hrnet --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00004 hrsub_pt_none --labels pylon_camera_node_label_hrnet_sub --target points --occlusion none
+00004 hrsub_pt_zb_c32 --labels pylon_camera_node_label_hrnet_sub --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00004 hr_pt_none --labels pylon_camera_node_label_hrnet --target points --occlusion none
+00004 hr_pt_zb_c32 --labels pylon_camera_node_label_hrnet --target points --occlusion zbuffer --zb-cell 32 --zb-tol-abs 0.5 --zb-tol-rel 0.1
+00004 hr_px_none --labels pylon_camera_node_label_hrnet --target pixels --occlusion none
+00004 hr_px_rcd --labels pylon_camera_node_label_hrnet --target pixels --occlusion raycast-depth --zb-tol-abs 0.5 --zb-tol-rel 0.1

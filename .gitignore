@@ -1,0 +1,39 @@
+# Datasets, run outputs and containers stay out of git (hundreds of GB)
+data/
+outputs/
+runs/
+containers/
+logs/
+figures/
+
+# Build products
+build/
+install/
+install_cuda/
+bin/
+pydeps/
+ros2_ws/build*/
+ros2_ws/install*/
+ros2_ws/log/
+
+# Third-party code is cloned separately (see README)
+third_party/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large binary artefacts
+*.tar
+*.sif
+*.bin
+*.npz
+*.ohm
+*.ply
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+.DS_Store
